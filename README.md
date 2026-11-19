@@ -114,4 +114,6 @@ npm.cmd run dist
 
 [项目计划](project_plan.md) · [协作规则](AGENTS.md) · [Windows 使用说明](docs/windows_release.md)
 
+Android 移植的分工、首个 PR 范围和代码入口见 [移植交接文档](docs/android_port_handoff.md)。
+
 功能调研参考了 [BiliMusic](https://github.com/HanversionOvO/BiliMusic) 和 [BBPlayer](https://github.com/bbplayer-app/BBPlayer)。
